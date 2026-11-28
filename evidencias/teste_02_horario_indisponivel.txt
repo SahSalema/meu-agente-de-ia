@@ -1,0 +1,44 @@
+PROJETO AUTO FÁCIL — SCTEC
+Aperfeiçoamento em Agentes de Inteligência Artificial
+
+TESTE 02 — HORÁRIOS INDISPONÍVEIS
+
+Data: 25/11/2026
+
+Objetivo: verificar se o agente identifica horários indisponíveis, apresenta alternativas e respeita o limite máximo de três tentativas.
+
+==================================================
+AUTO FÁCIL - ASSISTENTE DE AGENDAMENTOS
+==================================================
+
+Olá! Seja bem-vindo à oficina Auto Fácil.
+
+Tentativa 1 de 3
+Como podemos ajudar você? Quero agendar uma revisão às 12h.
+Horário identificado: 12h
+Horário indisponível ou não identificado.
+Horários disponíveis: 08h, 10h, 14h, 16h
+
+Tentativa 2 de 3
+Como podemos ajudar você? Gostaria de agendar às 15h.
+Horário identificado: 15h
+Horário indisponível ou não identificado.
+Horários disponíveis: 08h, 10h, 14h, 16h
+
+Tentativa 3 de 3
+Como podemos ajudar você? Quero agendar às 17h.
+Horário identificado: 17h
+Horário indisponível ou não identificado.
+Horários disponíveis: 08h, 10h, 14h, 16h
+
+Limite de tentativas atingido.
+Não foi possível realizar seu agendamento.
+Agradecemos o contato. Até breve!
+
+==================================================
+
+RESULTADO: APROVADO
+
+O agente identificou corretamente os horários solicitados, consultou a ferramenta de disponibilidade, apresentou alternativas e encerrou o atendimento após três tentativas, sem registrar agendamentos indevidos.
+
+Observação: evidência textual reproduzida a partir do resultado real da execução do programa, devido à impossibilidade técnica de realizar capturas de tela no equipamento utilizado.
