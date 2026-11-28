@@ -138,7 +138,7 @@ Essas funcionalidades representam possibilidades futuras e não fazem parte da v
 
 [Consultar documentação do projeto em PDF](LEIA-ME_Auto_Facil_corrigido.pdf)
 
-Assista ao vídeo no Youtube: https://youtu.be/0PCzfgnQ9Fo
+Assista ao vídeo no Youtube: https://youtu.be/-B5Gle68q2A
 
 ## 12. Conclusão
 
